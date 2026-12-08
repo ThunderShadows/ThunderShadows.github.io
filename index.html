@@ -6,8 +6,8 @@
   <title>S G Sumanth | Backend &amp; AI Engineer</title>
   <meta name="description" content="S G Sumanth is a backend engineer in Bengaluru. He builds AI agents, LLM pipelines and backend systems at Loan2Wheels (Aparoksha Financial Services).">
   <meta name="author" content="S G Sumanth">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f4f1ea">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0e1a">
   <link rel="canonical" href="https://sumanth.is-a.dev/">
   <meta property="og:title" content="S G Sumanth | Backend &amp; AI Engineer">
   <meta property="og:description" content="Backend engineer in Bengaluru building AI agents, LLM pipelines and backend systems.">
@@ -24,25 +24,14 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=Press+Start+2P&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <noscript>
     <style>
       .nav-toggle { display: none !important; }
-      .site-nav { display: block !important; position: static !important; }
+      .site-nav { display: block !important; }
     </style>
   </noscript>
-  <script>
-    (function () {
-      try {
-        var theme = localStorage.getItem("theme");
-        if (theme === "light" || theme === "dark") {
-          document.documentElement.setAttribute("data-theme", theme);
-        }
-        document.documentElement.classList.add("js");
-      } catch (e) {}
-    })();
-  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -76,23 +65,19 @@
   <a class="skip" href="#content">Skip to content</a>
 
   <header class="site-header">
-    <div class="wrap header-bar">
-      <a class="wordmark" href="#top">S G Sumanth</a>
-      <div class="header-tools">
-        <button type="button" class="icon-btn theme-toggle" aria-label="Switch color theme">
-          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.75"/>
-            <path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/>
-          </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" d="M16.5 13.5A6.5 6.5 0 0 1 9 6.2 6.5 6.5 0 1 0 16.5 13.5z"/>
-          </svg>
-        </button>
-        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
-          <span class="label-open">Menu</span>
-          <span class="label-close">Close</span>
-        </button>
+    <div class="deck hud">
+      <a class="wordmark" href="#top">
+        <span class="p1" aria-hidden="true">P1</span>
+        <span class="hud-name">S G Sumanth</span>
+      </a>
+      <div class="hud-stats" aria-hidden="true">
+        <p class="stat"><span class="hud-k">Score</span> <span class="stat-num" data-score>000000</span></p>
+        <p class="stat"><span class="hud-k">Stage</span> <span class="stat-num" data-stage>00</span><span class="stat-num">/06</span></p>
       </div>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="label-open">Menu</span>
+        <span class="label-close">Close</span>
+      </button>
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="#about">About</a></li>
@@ -106,214 +91,274 @@
     </div>
   </header>
 
-  <main id="content">
-    <div class="wrap">
-      <header class="masthead" id="top">
-        <div class="masthead-main">
-          <p class="eyebrow">Backend &amp; AI Engineer</p>
-          <h1>S G Sumanth</h1>
-          <p class="lede">Building accountable AI agents, LLM pipelines &amp; scalable backend systems.</p>
-        </div>
-        <div class="masthead-side">
-          <p class="location">Bengaluru, India</p>
-          <ul class="social">
-            <li><a href="https://github.com/ThunderShadows" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/s-g-sumanth-b8a969277" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-            <li><a href="https://x.com/SGSUMANTH1" target="_blank" rel="noopener noreferrer">X</a></li>
-            <li><a href="mailto:sumanthusha01@gmail.com">Email</a></li>
-          </ul>
-        </div>
-      </header>
+  <main id="content" tabindex="-1">
+    <header class="title-screen" id="top">
+      <p class="insert" aria-hidden="true">
+        <svg class="coin" viewBox="0 0 16 16" focusable="false">
+          <rect x="4" y="2" width="8" height="2" fill="#ffe7a3"/>
+          <rect x="2" y="4" width="12" height="2" fill="#ffe7a3"/>
+          <rect x="2" y="6" width="12" height="4" fill="#ffe7a3"/>
+          <rect x="7" y="7" width="2" height="2" fill="#0b0e1a"/>
+          <rect x="2" y="10" width="12" height="2" fill="#e0b85a"/>
+          <rect x="4" y="12" width="8" height="2" fill="#e0b85a"/>
+        </svg>
+        <span>Insert coin</span>
+      </p>
+      <p class="eyebrow">Backend &amp; AI Engineer</p>
+      <h1>S G Sumanth</h1>
+      <p class="lede">Building accountable AI agents, LLM pipelines &amp; scalable backend systems.</p>
+      <a class="start-btn" href="#about">
+        <span class="caret" aria-hidden="true"></span>
+        <span>Press start</span>
+      </a>
+      <div class="title-meta">
+        <p class="location">Bengaluru, India</p>
+        <ul class="social">
+          <li><a href="https://github.com/ThunderShadows" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/s-g-sumanth-b8a969277" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://x.com/SGSUMANTH1" target="_blank" rel="noopener noreferrer">X</a></li>
+          <li><a href="mailto:sumanthusha01@gmail.com">Email</a></li>
+        </ul>
+      </div>
+      <p class="controls">
+        <span class="hud-k">Controls</span>
+        <kbd>Tab</kbd> to select.
+        <kbd>1</kbd>–<kbd>6</kbd> jump to a stage.
+        <kbd>Esc</kbd> closes the menu.
+      </p>
+    </header>
 
-      <section id="about" class="section" aria-labelledby="about-title">
-        <h2 id="about-title"><span class="sec-num" aria-hidden="true">01</span> About</h2>
-        <div class="prose">
-          <p>Hi, I'm Sumanth — a backend engineer who goes down to the internals. I work as Backend Engineer L1 at Aparoksha Financial Services (Loan2Wheels) in Bengaluru, building Python, Go and Java services, LLM pipelines and production plumbing, and I completed my B.Tech in CSE at Dayananda Sagar University.</p>
-          <p>On the side I'm an indie hacker. I like building things end to end: voice agents, backend services, tiny ML models, bash that heals itself. Weekends are for photography, sketching anime characters, and reading Aurelius and Machiavelli.</p>
-          <p>These days it's all about AI agents that are accountable — permissions, audit trails, budgets.</p>
-          <blockquote>
-            <p>“You have power over your mind — not outside events. Realize this, and you will find strength.”</p>
-            <cite>— Marcus Aurelius</cite>
-          </blockquote>
+    <section id="about" class="section" aria-labelledby="about-title">
+      <h2 id="about-title"><span class="sec-num">01</span> About</h2>
+      <dl class="player-stats">
+        <div>
+          <dt>Player</dt>
+          <dd>Sumanth</dd>
         </div>
-      </section>
+        <div>
+          <dt>Role</dt>
+          <dd>Backend Engineer L1</dd>
+        </div>
+        <div>
+          <dt>Base</dt>
+          <dd>Bengaluru</dd>
+        </div>
+        <div>
+          <dt>Degree</dt>
+          <dd>B.Tech CSE</dd>
+        </div>
+      </dl>
+      <div class="prose">
+        <p>Hi, I'm Sumanth — a backend engineer who goes down to the internals. I work as Backend Engineer L1 at Aparoksha Financial Services (Loan2Wheels) in Bengaluru, building Python, Go and Java services, LLM pipelines and production plumbing, and I completed my B.Tech in CSE at Dayananda Sagar University.</p>
+        <p>On the side I'm an indie hacker. I like building things end to end: voice agents, backend services, tiny ML models, bash that heals itself. Weekends are for photography, sketching anime characters, and reading Aurelius and Machiavelli.</p>
+        <p>These days it's all about AI agents that are accountable — permissions, audit trails, budgets.</p>
+        <blockquote>
+          <p>“You have power over your mind — not outside events. Realize this, and you will find strength.”</p>
+          <cite>— Marcus Aurelius</cite>
+        </blockquote>
+      </div>
+    </section>
 
-      <section id="experience" class="section" aria-labelledby="experience-title">
-        <h2 id="experience-title"><span class="sec-num" aria-hidden="true">02</span> Experience</h2>
-        <article class="entry">
-          <h3>Backend Engineer L1</h3>
-          <p class="meta">Aparoksha Financial Services (Loan2Wheels) · June 2025 – Present · Bengaluru</p>
-          <ul>
-            <li>Built an LLM translation service (Python, Flask, OpenAI GPT-4o) that lets credit and operations teams read loan-eligibility rules in plain English. It deduplicates conditions, stores each unique translation so it is paid for only once, batches requests in groups of 20, and validates each JSON response.</li>
-            <li>Integrated a SarvamAI voice agent with Knowlarity telephony over SIP trunks to automate EMI repayment reminder calls for about 20,000 customers. A live server triggers each call and exposes a WebSocket the telephony API listens on; the agent is bridged to the customer and transfers to a human agent on request, with a timed queue delay based on agent availability.</li>
-            <li>Built an admin dashboard backend for managers and dealers to create and manage Agents, Dealers, Showrooms, Vehicles and Vehicle Manufacturers, with site distribution across Karnataka, Maharashtra and Gujarat.</li>
-            <li>Automated SSL/TLS renewal across 3 production domains: a daily cron job checks expiry and renews via certbot certonly within a 7-day threshold.</li>
-            <li>Diagnosed silent loss of WhatsApp delivery callbacks for six days on a lending platform, caused by a reverse proxy caching DNS for a mirrored upstream after a server address change. Fixed it with a zero-downtime reload, and proposed a static/private IP, a duplicate-send guard, and a callback-silence alert so the same failure would be caught quickly.</li>
-          </ul>
-        </article>
-      </section>
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <h2 id="experience-title"><span class="sec-num">02</span> Experience</h2>
+      <article class="entry">
+        <h3>Backend Engineer L1</h3>
+        <p class="meta">Aparoksha Financial Services (Loan2Wheels) · June 2025 – Present · Bengaluru</p>
+        <ul>
+          <li>Built an LLM translation service (Python, Flask, OpenAI GPT-4o) that lets credit and operations teams read loan-eligibility rules in plain English. It deduplicates conditions, stores each unique translation so it is paid for only once, batches requests in groups of 20, and validates each JSON response.</li>
+          <li>Integrated a SarvamAI voice agent with Knowlarity telephony over SIP trunks to automate EMI repayment reminder calls for about 20,000 customers. A live server triggers each call and exposes a WebSocket the telephony API listens on; the agent is bridged to the customer and transfers to a human agent on request, with a timed queue delay based on agent availability.</li>
+          <li>Built an admin dashboard backend for managers and dealers to create and manage Agents, Dealers, Showrooms, Vehicles and Vehicle Manufacturers, with site distribution across Karnataka, Maharashtra and Gujarat.</li>
+          <li>Automated SSL/TLS renewal across 3 production domains: a daily cron job checks expiry and renews via certbot certonly within a 7-day threshold.</li>
+          <li>Diagnosed silent loss of WhatsApp delivery callbacks for six days on a lending platform, caused by a reverse proxy caching DNS for a mirrored upstream after a server address change. Fixed it with a zero-downtime reload, and proposed a static/private IP, a duplicate-send guard, and a callback-silence alert so the same failure would be caught quickly.</li>
+        </ul>
+      </article>
+    </section>
 
-      <section id="projects" class="section" aria-labelledby="projects-title">
-        <h2 id="projects-title"><span class="sec-num" aria-hidden="true">03</span> Projects</h2>
-        <ol class="projects">
-          <li class="project">
-            <span class="project-index" aria-hidden="true"></span>
-            <div class="project-body">
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <h2 id="projects-title"><span class="sec-num">03</span> Projects</h2>
+      <ol class="levels">
+        <li class="level">
+          <article>
+            <div class="level-top">
+              <p class="level-id">Lv <span class="lv-num"></span></p>
               <h3>RapportAI</h3>
-              <p>A support-ticket agent for a billing team. A Java Spring Boot service keeps the system of record — customers, plans, subscriptions, orders, refunds and notes — while a Python agent reads it through scoped tools, searches policies with Postgres full-text, and drafts findings, a recommendation and a reply. A refund or plan change has to cite a retrieved policy, and a reply that claims an action was already taken is corrected or handed to a human.</p>
-              <ul class="tags" aria-label="Tech stack for RapportAI">
-                <li>Java</li>
-                <li>Spring Boot</li>
-                <li>Postgres</li>
-                <li>Flyway</li>
-                <li>Python</li>
-                <li>FastAPI</li>
-                <li>LangGraph</li>
-              </ul>
             </div>
-          </li>
-          <li class="project">
-            <span class="project-index" aria-hidden="true"></span>
-            <div class="project-body">
-              <h3>Bastion</h3>
-              <p>An agent control plane. Tool calls pass through a Go gateway, and untrusted tool code runs in a Rust wasmtime sandbox, inside a WASM boundary.</p>
-              <ul class="tags" aria-label="Tech stack for Bastion">
-                <li>Go</li>
-                <li>Rust</li>
-                <li>wasmtime</li>
-                <li>WebAssembly</li>
-              </ul>
-            </div>
-          </li>
-          <li class="project">
-            <span class="project-index" aria-hidden="true"></span>
-            <div class="project-body">
-              <h3>DocChat</h3>
-              <p>A RAG assistant over uploaded documents. Upload a PDF, text or Markdown file and ask a question. The answer streams back with citations to the file and page, or says it is not in the documents. Each answer can be marked up or down, and an evaluation script scores retrieval and quality.</p>
-              <ul class="tags" aria-label="Tech stack for DocChat">
-                <li>Python</li>
-                <li>FastAPI</li>
-                <li>LangChain</li>
-                <li>Postgres</li>
-                <li>pgvector</li>
-                <li>React</li>
-                <li>TypeScript</li>
-              </ul>
-            </div>
-          </li>
-          <li class="project">
-            <span class="project-index" aria-hidden="true"></span>
-            <div class="project-body">
-              <h3>Vaultline</h3>
-              <p>A banking API for accounts, transfers, history and admin review, with API docs. Idempotency keys and ordered row locks make sure a retry, or a rush of concurrent requests, moves the money once. Each transfer writes a debit and a credit, and the ledger sums to zero. Fraud rules reject or hold risky payments, sensitive fields are encrypted, and a hash-chained audit log shows whether a row was changed.</p>
-              <ul class="tags" aria-label="Tech stack for Vaultline">
-                <li>Java</li>
-                <li>Spring Boot</li>
-                <li>PostgreSQL</li>
-                <li>Kafka</li>
-                <li>OpenBao</li>
-              </ul>
-            </div>
-          </li>
-          <li class="project">
-            <span class="project-index" aria-hidden="true"></span>
-            <div class="project-body">
-              <h3>Lookout</h3>
-              <p>An observability platform for a handful of services. Prometheus scrapes metrics and evaluates alert rules for errors, latency and downtime. Logs and request events move through Kafka into ClickHouse. Grafana dashboards and a z-score detector show when the error rate jumps above its baseline. The stack runs on Kubernetes.</p>
-              <ul class="tags" aria-label="Tech stack for Lookout">
-                <li>Go</li>
-                <li>Kafka</li>
-                <li>ClickHouse</li>
-                <li>Prometheus</li>
-                <li>Grafana</li>
-                <li>Kubernetes</li>
-              </ul>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-      <section id="skills" class="section" aria-labelledby="skills-title">
-        <h2 id="skills-title"><span class="sec-num" aria-hidden="true">04</span> Skills</h2>
-        <ul class="skill-groups">
-          <li>
-            <h3>Languages</h3>
-            <ul class="tags" aria-label="Languages">
-              <li>Python</li>
-              <li>Go</li>
+            <p>A support-ticket agent for a billing team. A Java Spring Boot service keeps the system of record — customers, plans, subscriptions, orders, refunds and notes — while a Python agent reads it through scoped tools, searches policies with Postgres full-text, and drafts findings, a recommendation and a reply. A refund or plan change has to cite a retrieved policy, and a reply that claims an action was already taken is corrected or handed to a human.</p>
+            <ul class="tags" aria-label="Tech stack for RapportAI">
               <li>Java</li>
-              <li>SQL</li>
-              <li>Bash</li>
+              <li>Spring Boot</li>
+              <li>Postgres</li>
+              <li>Flyway</li>
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>LangGraph</li>
+            </ul>
+          </article>
+        </li>
+        <li class="level">
+          <article>
+            <div class="level-top">
+              <p class="level-id">Lv <span class="lv-num"></span></p>
+              <h3>Bastion</h3>
+            </div>
+            <p>An agent control plane. Tool calls pass through a Go gateway, and untrusted tool code runs in a Rust wasmtime sandbox, inside a WASM boundary.</p>
+            <ul class="tags" aria-label="Tech stack for Bastion">
+              <li>Go</li>
               <li>Rust</li>
+              <li>wasmtime</li>
+              <li>WebAssembly</li>
+            </ul>
+          </article>
+        </li>
+        <li class="level">
+          <article>
+            <div class="level-top">
+              <p class="level-id">Lv <span class="lv-num"></span></p>
+              <h3>DocChat</h3>
+            </div>
+            <p>A RAG assistant over uploaded documents. Upload a PDF, text or Markdown file and ask a question. The answer streams back with citations to the file and page, or says it is not in the documents. Each answer can be marked up or down, and an evaluation script scores retrieval and quality.</p>
+            <ul class="tags" aria-label="Tech stack for DocChat">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>LangChain</li>
+              <li>Postgres</li>
+              <li>pgvector</li>
+              <li>React</li>
               <li>TypeScript</li>
             </ul>
-          </li>
-          <li>
-            <h3>AI / LLM</h3>
-            <ul class="tags" aria-label="AI and LLM">
-              <li>LLM agents</li>
-              <li>RAG</li>
-              <li>MCP</li>
-              <li>LangGraph</li>
-              <li>voice AI (SarvamAI)</li>
-            </ul>
-          </li>
-          <li>
-            <h3>Backend</h3>
-            <ul class="tags" aria-label="Backend">
-              <li>FastAPI</li>
-              <li>Flask</li>
+          </article>
+        </li>
+        <li class="level">
+          <article>
+            <div class="level-top">
+              <p class="level-id">Lv <span class="lv-num"></span></p>
+              <h3>Vaultline</h3>
+            </div>
+            <p>A banking API for accounts, transfers, history and admin review, with API docs. Idempotency keys and ordered row locks make sure a retry, or a rush of concurrent requests, moves the money once. Each transfer writes a debit and a credit, and the ledger sums to zero. Fraud rules reject or hold risky payments, sensitive fields are encrypted, and a hash-chained audit log shows whether a row was changed.</p>
+            <ul class="tags" aria-label="Tech stack for Vaultline">
+              <li>Java</li>
               <li>Spring Boot</li>
-              <li>REST</li>
-              <li>gRPC</li>
-              <li>WebSockets</li>
-              <li>nginx</li>
+              <li>PostgreSQL</li>
+              <li>Kafka</li>
+              <li>OpenBao</li>
             </ul>
-          </li>
-          <li>
-            <h3>Data &amp; Cloud</h3>
-            <ul class="tags" aria-label="Data and cloud">
-              <li>Postgres/pgvector</li>
-              <li>Docker</li>
-              <li>AWS</li>
-              <li>GCP</li>
-              <li>GitHub Actions</li>
+          </article>
+        </li>
+        <li class="level">
+          <article>
+            <div class="level-top">
+              <p class="level-id">Lv <span class="lv-num"></span></p>
+              <h3>Lookout</h3>
+            </div>
+            <p>An observability platform for a handful of services. Prometheus scrapes metrics and evaluates alert rules for errors, latency and downtime. Logs and request events move through Kafka into ClickHouse. Grafana dashboards and a z-score detector show when the error rate jumps above its baseline. The stack runs on Kubernetes.</p>
+            <ul class="tags" aria-label="Tech stack for Lookout">
+              <li>Go</li>
+              <li>Kafka</li>
+              <li>ClickHouse</li>
+              <li>Prometheus</li>
+              <li>Grafana</li>
+              <li>Kubernetes</li>
             </ul>
-          </li>
-        </ul>
-      </section>
+          </article>
+        </li>
+      </ol>
+    </section>
 
-      <section id="education" class="section" aria-labelledby="education-title">
-        <h2 id="education-title"><span class="sec-num" aria-hidden="true">05</span> Education &amp; Awards</h2>
-        <article class="entry">
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <h2 id="skills-title"><span class="sec-num">04</span> Skills</h2>
+      <ul class="skill-groups">
+        <li>
+          <h3>Languages</h3>
+          <ul class="tags" aria-label="Languages">
+            <li>Python</li>
+            <li>Go</li>
+            <li>Java</li>
+            <li>SQL</li>
+            <li>Bash</li>
+            <li>Rust</li>
+            <li>TypeScript</li>
+          </ul>
+        </li>
+        <li>
+          <h3>AI / LLM</h3>
+          <ul class="tags" aria-label="AI and LLM">
+            <li>LLM agents</li>
+            <li>RAG</li>
+            <li>MCP</li>
+            <li>LangGraph</li>
+            <li>voice AI (SarvamAI)</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Backend</h3>
+          <ul class="tags" aria-label="Backend">
+            <li>FastAPI</li>
+            <li>Flask</li>
+            <li>Spring Boot</li>
+            <li>REST</li>
+            <li>gRPC</li>
+            <li>WebSockets</li>
+            <li>nginx</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Data &amp; Cloud</h3>
+          <ul class="tags" aria-label="Data and cloud">
+            <li>Postgres/pgvector</li>
+            <li>Docker</li>
+            <li>AWS</li>
+            <li>GCP</li>
+            <li>GitHub Actions</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section id="education" class="section" aria-labelledby="education-title">
+      <h2 id="education-title"><span class="sec-num">05</span> Education &amp; Awards</h2>
+      <article class="entry degree">
+        <div>
           <h3>B.Tech in Computer Science &amp; Engineering</h3>
           <p class="meta">Dayananda Sagar University · Nov 2022 – 28 Oct 2026 · GPA 9.36/10</p>
-        </article>
-        <h3 class="awards-title">Awards</h3>
-        <ul class="awards">
-          <li><strong>1st Place</strong>, Ideaverse'25 (IEEE ITSoc, DSU) — lunar-rover navigation using LiDAR-camera fusion and reinforcement learning</li>
-          <li><strong>Winner</strong>, Nokia University Collaboration Challenge (Best Implementation) — TinyML weather station (~6 KB model)</li>
-          <li><strong>Top 15</strong>, NITK Surathkal Capture The Flag</li>
-          <li><strong>Microsoft Certified</strong>: Azure AI Fundamentals (AI-900)</li>
-        </ul>
-      </section>
-
-      <section id="contact" class="section" aria-labelledby="contact-title">
-        <h2 id="contact-title"><span class="sec-num" aria-hidden="true">06</span> Contact</h2>
-        <div class="prose">
-          <p>Get in touch via email or LinkedIn.</p>
         </div>
-        <ul class="contact-list">
-          <li><a href="mailto:sumanthusha01@gmail.com">sumanthusha01@gmail.com</a></li>
-          <li><a href="https://www.linkedin.com/in/s-g-sumanth-b8a969277" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-          <li><a href="https://github.com/ThunderShadows" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        </ul>
-      </section>
-    </div>
+        <p class="hi" aria-hidden="true"><span class="hud-k">GPA</span> <span class="hi-num">9.36</span><span class="hi-den">/10</span></p>
+      </article>
+      <h3 class="awards-title">Awards</h3>
+      <ol class="board">
+        <li>
+          <span class="rank" aria-hidden="true">01</span>
+          <p><strong>1st Place</strong>, Ideaverse'25 (IEEE ITSoc, DSU) — lunar-rover navigation using LiDAR-camera fusion and reinforcement learning</p>
+        </li>
+        <li>
+          <span class="rank" aria-hidden="true">02</span>
+          <p><strong>Winner</strong>, Nokia University Collaboration Challenge (Best Implementation) — TinyML weather station (~6 KB model)</p>
+        </li>
+        <li>
+          <span class="rank" aria-hidden="true">03</span>
+          <p><strong>Top 15</strong>, NITK Surathkal Capture The Flag</p>
+        </li>
+        <li>
+          <span class="rank" aria-hidden="true">04</span>
+          <p><strong>Microsoft Certified</strong>: Azure AI Fundamentals (AI-900)</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <h2 id="contact-title"><span class="sec-num">06</span> Contact</h2>
+      <div class="prose">
+        <p>Get in touch via email or LinkedIn.</p>
+      </div>
+      <ul class="contact-list">
+        <li><a href="mailto:sumanthusha01@gmail.com">sumanthusha01@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/s-g-sumanth-b8a969277" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/ThunderShadows" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
+    <div class="play footer-inner">
       <p>&copy; 2026 S G Sumanth. Built with care.</p>
       <a href="#top">Back to top</a>
     </div>
