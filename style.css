@@ -368,28 +368,15 @@ h1 {
   .masthead {
     grid-template-columns: minmax(0, 1fr) 16.5rem;
     column-gap: clamp(1.5rem, 3vw, 2.5rem);
-    row-gap: 0.35rem;
     align-items: end;
     padding: clamp(3.5rem, 6vw, 5.75rem) 0 clamp(2.25rem, 4vw, 3.75rem);
   }
 
-  .masthead-main { display: contents; }
+  h1 { font-size: clamp(3.6rem, 4.6vw, 5.15rem); }
 
-  .eyebrow,
-  h1 { grid-column: 1 / -1; }
+  .lede { margin-top: 0.85rem; }
 
-  h1 { font-size: clamp(4.6rem, 6vw, 6rem); }
-
-  .lede {
-    grid-column: 1;
-    margin-top: 1.15rem;
-  }
-
-  .masthead-side {
-    grid-column: 2;
-    grid-row: 3;
-    text-align: right;
-  }
+  .masthead-side { text-align: right; }
 
   .masthead-side .social {
     flex-direction: column;
@@ -533,7 +520,34 @@ h3 {
 
 .project p {
   margin-top: 0.45rem;
-  max-width: 62ch;
+  max-width: 65ch;
+}
+
+@media (max-width: 639px) {
+  .project {
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 0.65rem;
+    row-gap: 0.5rem;
+  }
+
+  .project-body { display: contents; }
+
+  .project-index {
+    grid-column: 1;
+    grid-row: 1;
+    padding-top: 0.35rem;
+  }
+
+  .project h3 {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .project p,
+  .project .tags {
+    grid-column: 1 / -1;
+    max-width: none;
+  }
 }
 
 .tags {
