@@ -76,6 +76,41 @@
     .map(function (link) { return document.querySelector(link.getAttribute("href")); })
     .filter(Boolean);
 
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+  if (finePointer && !reduceMotion) {
+    var spotFrame = 0;
+    window.addEventListener("pointermove", function (event) {
+      if (spotFrame) return;
+      var x = event.clientX;
+      var y = event.clientY;
+      spotFrame = window.requestAnimationFrame(function () {
+        spotFrame = 0;
+        root.classList.add("spot");
+        root.style.setProperty("--mx", x + "px");
+        root.style.setProperty("--my", y + "px");
+      });
+    }, { passive: true });
+  }
+
+  var projectCards = document.querySelectorAll(".project");
+  if (!reduceMotion && "IntersectionObserver" in window && projectCards.length) {
+    root.classList.add("reveal");
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-in");
+        revealObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.05, rootMargin: "0px 0px 8% 0px" });
+
+    Array.prototype.forEach.call(projectCards, function (card, index) {
+      card.style.setProperty("--i", String(index));
+      revealObserver.observe(card);
+    });
+  }
+
   if ("IntersectionObserver" in window && sections.length) {
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
