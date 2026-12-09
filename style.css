@@ -500,21 +500,24 @@ h3 {
 }
 
 .screen {
-  display: grid;
-  place-items: center;
-  min-height: 240px;
-  padding: 1rem;
-  background-color: #1a2229;
-  background-image:
-    linear-gradient(rgba(169, 208, 200, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(169, 208, 200, 0.07) 1px, transparent 1px);
-  background-size: 12px 12px;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #1a2229;
 }
 
-.screen svg {
-  width: min(100%, 340px);
-  height: auto;
-  shape-rendering: crispEdges;
+.screen picture,
+.thumb picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.screen img,
+.thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .stats {
@@ -834,21 +837,10 @@ cite {
 .cards-2 > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 
 .thumb {
-  display: grid;
-  place-items: center;
-  height: 132px;
-  background-color: #1a2229;
-  background-image:
-    linear-gradient(rgba(169, 208, 200, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(169, 208, 200, 0.07) 1px, transparent 1px);
-  background-size: 12px 12px;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #1a2229;
   border-bottom: 2px solid var(--line);
-}
-
-.thumb svg {
-  width: 7.5rem;
-  height: auto;
-  shape-rendering: crispEdges;
 }
 
 .project-body { padding: 1.05rem 1.05rem 1.15rem; }
@@ -1016,8 +1008,6 @@ cite {
 
   .stats,
   .cards-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-
-  .screen { min-height: 300px; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
