@@ -414,7 +414,7 @@
             <div class="project-body">
               <p class="meta-row"><span>03</span><span class="sep" aria-hidden="true">/</span><span>Documents</span></p>
               <h3><a class="card-link" href="https://docchat-514.pages.dev/" target="_blank" rel="noopener noreferrer" aria-label="DocChat, live demo (opens in a new tab)">DocChat <span aria-hidden="true">&#8599;</span></a></h3>
-              <p>A RAG assistant over uploaded documents. Upload a PDF, text or Markdown file and ask a question. The answer streams back with citations to the file and page, or says it is not in the documents. Each answer can be marked up or down, and an evaluation script scores retrieval and quality.</p>
+              <p>A RAG assistant over uploaded documents, live on free tiers. Upload a PDF, text or Markdown file (duplicates are skipped by SHA-256) and ask a question. The answer streams back with citations to the file and page, or says it is not in the documents. Answers can be marked up or down, and a Stats page shows median response time, thumbs-up rate and average match score. A 20-question evaluation compared 500 and 800-character chunks: the right document was found 20 of 20 times with both, so I kept 800, which needs 37% fewer chunks.</p>
               <ul class="tags" aria-label="Tech stack for DocChat">
                 <li>Python</li><li>FastAPI</li><li>LangChain</li><li>Postgres</li><li>pgvector</li><li>React</li><li>TypeScript</li>
               </ul>
